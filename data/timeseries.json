@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:50:37.874Z",
+  "generatedAt": "2026-11-30T17:55:37.085Z",
   "metric": "additions",
   "metricNote": "Cumulative chart sums filtered additions on the default branch (trunk). Merge commits skipped. Ignored paths, blocklisted repos/authors, and oversized single-file adds excluded.",
   "committers": {
@@ -9,10 +9,10 @@
   },
   "summary": {
     "reposScanned": 51,
-    "commitsSeen": 423,
+    "commitsSeen": 424,
     "commitsCounted": 364,
     "commitsAuthorBlocked": 0,
-    "filesIgnored": 1622,
+    "filesIgnored": 1624,
     "filesOversized": 5,
     "totalAdditions": 39564,
     "byCommitter": {
