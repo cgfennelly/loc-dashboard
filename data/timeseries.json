@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:16:09.657Z",
+  "generatedAt": "2026-12-23T12:57:36.606Z",
   "metric": "additions",
   "metricNote": "Cumulative chart sums filtered additions on the default branch (trunk). Merge commits skipped. Ignored paths, blocklisted repos/authors, and oversized single-file adds excluded.",
   "committers": {
@@ -8,20 +8,20 @@
     "unknown": "Other"
   },
   "summary": {
-    "reposScanned": 51,
-    "commitsSeen": 445,
-    "commitsCounted": 364,
+    "reposScanned": 52,
+    "commitsSeen": 447,
+    "commitsCounted": 365,
     "commitsAuthorBlocked": 0,
-    "filesIgnored": 1666,
+    "filesIgnored": 1668,
     "filesOversized": 5,
-    "totalAdditions": 39564,
+    "totalAdditions": 39817,
     "byCommitter": {
       "human": {
         "label": "Chris",
-        "additions": 24621,
+        "additions": 24874,
         "deletions": 2725,
-        "net": 21896,
-        "commits": 327
+        "net": 22149,
+        "commits": 328
       },
       "agent": {
         "label": "Cursor Agent",
@@ -197,6 +197,14 @@
           "deletions": 43,
           "net": 30,
           "commits": 7
+        }
+      },
+      "cgfennelly/grafana-poc": {
+        "human": {
+          "additions": 253,
+          "deletions": 0,
+          "net": 253,
+          "commits": 1
         }
       },
       "cgfennelly/habit-tracker": {
@@ -481,11 +489,12 @@
         "displayName": "Chris Fennelly",
         "bucket": "agent",
         "label": "Cursor Agent",
-        "additions": 5783,
+        "additions": 6036,
         "deletions": 350,
-        "net": 5433,
-        "commits": 11,
+        "net": 5686,
+        "commits": 12,
         "repos": [
+          "cgfennelly/grafana-poc",
           "cgfennelly/habit-tracker",
           "cgfennelly/oracle-vm-setup",
           "cgfennelly/scratchpad"
@@ -4198,6 +4207,31 @@
       "deletions": 53,
       "net": 784,
       "commits": 1
+    },
+    {
+      "date": "2026-12-23",
+      "byCommitter": {
+        "human": {
+          "additions": 253,
+          "deletions": 0,
+          "net": 253,
+          "commits": 1
+        }
+      },
+      "byRepo": {
+        "cgfennelly/grafana-poc": {
+          "human": {
+            "additions": 253,
+            "deletions": 0,
+            "net": 253,
+            "commits": 1
+          }
+        }
+      },
+      "additions": 253,
+      "deletions": 0,
+      "net": 253,
+      "commits": 1
     }
   ],
   "cumulative": [
@@ -5430,6 +5464,15 @@
       "total": 39564,
       "byCommitter": {
         "human": 24621,
+        "agent": 14943,
+        "unknown": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "total": 39817,
+      "byCommitter": {
+        "human": 24874,
         "agent": 14943,
         "unknown": 0
       }
